@@ -103,7 +103,7 @@ Longer history is optional and has a disk limit you choose. Pro and Elite aren't
 | Linux | Preview with a desktop app and firewall |
 | macOS | Pending Testing |
 
-1. Run the installer you received. There's no public download yet.
+1. [Download the Windows x64 or Linux amd64 prerelease](https://github.com/Mainkill1/DeadPort-Community/releases/tag/v0.1.44) and follow the installation instructions for your system.
 2. Leave DeadPort in **Observe** while you use your apps as usual.
 3. Open **Overview** and review the apps it found.
 4. Switch to **Protect** when you're happy with the results.
