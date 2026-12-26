@@ -6,7 +6,7 @@
 
 An application firewall for Windows and Linux, with live traffic, DNS filtering and clear answers about why something was blocked.
 
-[Features](#features) · [Plans](#plans) · [Get started](#get-started) · [Security](SECURITY.md)
+[Download 0.1.51 for Windows or Linux](https://github.com/Mainkill1/DeadPort-Community/releases/tag/v0.1.51) · [Features](#features) · [Plans](#plans) · [Get started](#get-started) · [Security](SECURITY.md)
 
 <img src="[docs/images/overview.png](https://github.com/user-attachments/assets/dca6e917-b379-45e7-b4bc-dc1a660961d3)" alt="DeadPort Overview showing live upload and download speeds, the busiest apps and connections that would have been blocked" width="900">
 
@@ -103,7 +103,7 @@ Longer history is optional and has a disk limit you choose. Pro and Elite aren't
 | Linux | Preview with a desktop app and firewall |
 | macOS | Pending Testing |
 
-1. Run the installer you received. There's no public download yet.
+1. [Download the 0.1.51 prerelease](https://github.com/Mainkill1/DeadPort-Community/releases/tag/v0.1.51) and follow the installation steps for your platform.
 2. Leave DeadPort in **Observe** while you use your apps as usual.
 3. Open **Overview** and review the apps it found.
 4. Switch to **Protect** when you're happy with the results.
