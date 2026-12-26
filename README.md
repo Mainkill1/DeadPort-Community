@@ -32,7 +32,7 @@ Most apps go online without telling you. DeadPort shows you which app is connect
 
 When an app set to Prompt tries to connect, you see its name, signature and destination. Allow or block it once, for a while or for good. You can also block a whole folder at once. Pro and Elite can allow one too, which is handy for software you build yourself.
 
-<img src="https://github.com/user-attachments/assets/8f07d5b4-7294-4007-a711-c4a511ea3a0a" alt="A DeadPort prompt asking whether to allow or block a folder" width="800">
+<img src="https://github.com/user-attachments/assets/8b5d8e16-1fc8-43f4-861f-b6ba85510594" alt="A DeadPort prompt asking whether to allow or block a folder" width="800">
 
 ### Control every app from one list
 
