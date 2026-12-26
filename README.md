@@ -6,14 +6,17 @@
 
 An application firewall for Windows and Linux, with live traffic, DNS filtering and clear answers about why something was blocked.
 
-[Download 0.1.51 for Windows or Linux](https://github.com/Mainkill1/DeadPort-Community/releases/tag/v0.1.51) · [Features](#features) · [Plans](#plans) · [Get started](#get-started) · [Security](SECURITY.md)
+[Download 0.1.51 for Windows or Linux](https://github.com/Mainkill1/DeadPort-Community/releases/tag/v0.1.51)  
+[Features](#features) · [Plans](#plans) · [Get started](#get-started)
 
-<img src="[docs/images/overview.png](https://github.com/user-attachments/assets/dca6e917-b379-45e7-b4bc-dc1a660961d3)" alt="DeadPort Overview showing live upload and download speeds, the busiest apps and connections that would have been blocked" width="900">
+<img src="https://github.com/user-attachments/assets/dca6e917-b379-45e7-b4bc-dc1a660961d3" alt="DeadPort Overview showing live upload and download speeds, the busiest apps and connections that would have been blocked" width="900">
 
 </div>
 
 > [!NOTE]
-> DeadPort is in testing. Builds are unsigned, so Windows may show a warning when you run the installer.
+> Builds are unsigned and paid for features are currently not available.  
+> This is not a perfected release, we are in beta. This software can have issues.  
+> Please report any bugs under [Issues](https://github.com/Mainkill1/DeadPort-Community/issues)
 
 ## Why DeadPort?
 
@@ -44,10 +47,9 @@ See open connections by app or destination, then use Timeline to look into a spi
 
 | Live connections | World map |
 | --- | --- |
-| <img src="https://github.com/user-attachments/assets/59778292-097b-45f2-9814-b72457fb48eb" alt="Live connections grouped by app with speeds and decisions"> | <img src="docs/images/map.png" alt="A world map of estimated connection locations"> |
+| <img src="https://github.com/user-attachments/assets/59778292-097b-45f2-9814-b72457fb48eb" alt="Live connections grouped by app with speeds and decisions"> | <img src="https://github.com/user-attachments/assets/06dfb401-180d-4caf-9fc2-b0bea010717c" alt="A world map of estimated connection locations"> |
 | **Timeline** | **Logs** |
-| <img src="https://github.com/user-attachments/assets/b8954e38-50fc-4519-88e2-2a6cad878d09" alt="A traffic timeline with a breakdown by app"> | <img src="docs/images/logs.png" alt="Firewall logs with details of the rule behind a decision"> |
-
+| <img src="https://github.com/user-attachments/assets/b8954e38-50fc-4519-88e2-2a6cad878d09" alt="A traffic timeline with a breakdown by app"> | <img src="https://github.com/user-attachments/assets/d0ca8273-8d68-4164-9855-60a94225c03e" alt="Firewall logs with details of the rule behind a decision"> |
 
 ### Filter DNS
 
